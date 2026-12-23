@@ -1,0 +1,59 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.trengy/mcp",
+  "title": "Trengy",
+  "description": "TRON Energy for USDT transfers: price, balance, orders; buying only when you enable it.",
+  "version": "0.1.0",
+  "websiteUrl": "https://trengy.io/developers",
+  "repository": {
+    "url": "https://github.com/trengy-io/trengy-mcp",
+    "source": "github"
+  },
+  "packages": [
+    {
+      "registryType": "npm",
+      "registryBaseUrl": "https://registry.npmjs.org",
+      "identifier": "trengy-mcp",
+      "version": "0.1.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "TRENGY_API_KEY",
+          "description": "Trengy API key for balance, orders and purchases. Without it only the price, the estimate and the TRX transfer status work. Prefer a read-only key.",
+          "isRequired": false,
+          "isSecret": true,
+          "format": "string"
+        },
+        {
+          "name": "TRENGY_ALLOW_PURCHASES",
+          "description": "Set to true to offer the buy_energy tool, which spends money from your Trengy balance. Off by default.",
+          "isRequired": false,
+          "format": "boolean",
+          "default": "false",
+          "choices": ["false", "true"]
+        },
+        {
+          "name": "TRENGY_MAX_TRX_PER_ORDER",
+          "description": "Required when purchases are on: the most one order may cost, TRX.",
+          "isRequired": false,
+          "format": "number"
+        },
+        {
+          "name": "TRENGY_MAX_TRX_PER_SESSION",
+          "description": "Required when purchases are on: the most all orders may cost until the server restarts, TRX.",
+          "isRequired": false,
+          "format": "number"
+        },
+        {
+          "name": "TRENGY_PURCHASE_WAIT_SECONDS",
+          "description": "Optional: how long buy_energy waits for delivery, whole seconds from 0 to 600.",
+          "isRequired": false,
+          "format": "number",
+          "default": "30"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "trengy-mcp",
+  "version": "0.1.0",
+  "description": "MCP server for the Trengy API: TRON Energy prices, balance and orders; purchases only when you enable them.",
+  "keywords": ["mcp", "model-context-protocol", "mcp-server", "trengy", "tron", "energy", "usdt", "trc20"],
+  "homepage": "https://trengy.io/developers",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/trengy-io/trengy-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/trengy-io/trengy-mcp/issues"
+  },
+  "license": "MIT",
+  "author": "Trengy",
+  "mcpName": "io.trengy/mcp",
+  "type": "module",
+  "bin": {
+    "trengy-mcp": "dist/index.js"
+  },
+  "main": "./dist/server.js",
+  "types": "./dist/server.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/server.d.ts",
+      "default": "./dist/server.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "node scripts/clean.mjs && tsc -p tsconfig.json && node scripts/chmod.mjs",
+    "test": "npm run build && node --test --test-concurrency=4 test/",
+    "prepack": "npm run build"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "trengy": "^0.1.0",
+    "zod": "^4.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "20.19.43",
+    "ajv": "8.20.0",
+    "ajv-formats": "3.0.1",
+    "typescript": "5.9.3"
+  }
+}
