@@ -19,7 +19,7 @@ export type { ServerConfig, PurchaseConfig } from './config.js';
 export { PurchaseBudget } from './budget.js';
 export type { Purchase, PurchaseState } from './budget.js';
 
-export const VERSION = '0.1.0';
+export const VERSION = '0.1.1';
 
 const INSTRUCTIONS = [
   'Trengy sells TRON Energy for USDT (TRC-20) transfers. Prices are in SUN per unit of Energy (1 TRX = 1,000,000 SUN); balances are in TRX.',

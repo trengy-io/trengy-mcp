@@ -3,7 +3,7 @@
   "name": "io.trengy/mcp",
   "title": "Trengy",
   "description": "TRON Energy for USDT transfers: price, balance, orders; buying only when you enable it.",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "websiteUrl": "https://trengy.io/developers",
   "repository": {
     "url": "https://github.com/trengy-io/trengy-mcp",
@@ -14,7 +14,7 @@
       "registryType": "npm",
       "registryBaseUrl": "https://registry.npmjs.org",
       "identifier": "trengy-mcp",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "transport": {
         "type": "stdio"
       },

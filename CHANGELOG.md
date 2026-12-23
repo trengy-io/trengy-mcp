@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.1 - Documentation rewritten, no code changes
+
+- README rewritten to be shorter and easier to read; fine points moved to `docs/details.md`.
+
 ## 0.1.0 - 2026-12-23
 
 - First release. Runs on your computer over stdio with your own API key.
